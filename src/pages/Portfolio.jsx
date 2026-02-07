@@ -9,7 +9,7 @@ export default function Portfolio() {
         {/* Left Section - Image + Lists */}
         <div>
           <img
-            src="/images/portfolio.png"
+            src= "/publicimages/Screenshot 2025-09-21 085858.png"
             alt="Portfolio Screenshot"
             className="rounded-lg shadow-lg w-full"
           />
@@ -66,13 +66,13 @@ export default function Portfolio() {
 
       {/* Buttons */}
       <div className="mt-10 flex flex-wrap gap-4">
-        <a
+        {/* <a
           href="https://github.com/Agoa-Elizabeth/portfolio-site"
           target="_blank"
           className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
         >
           GitHub Repo
-        </a>
+        </a> */}
 
         <a
           href="/"

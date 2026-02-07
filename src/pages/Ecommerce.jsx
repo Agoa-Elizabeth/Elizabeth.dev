@@ -9,7 +9,7 @@ export default function Ecommerce() {
         {/* Left Side - Image + Features */}
         <div>
           <img
-            src="/images/Screenshot-Ecommerce.png"
+            src= "/publicimages/Screenshot 2025-05-09 135136.png"
             alt="E-commerce Screenshot"
             className="rounded-xl shadow w-full mb-6"
           />
@@ -83,13 +83,13 @@ export default function Ecommerce() {
 
       {/* Buttons */}
       <div className="flex flex-wrap gap-4 mt-10">
-        <a
+        {/* <a
           href="https://github.com/Agoa-Elizabeth/CSE-25-02-ST-ASSESSMENT"
           target="_blank"
           className="px-4 py-2 border border-blue-500 text-blue-500 rounded hover:bg-blue-500 hover:text-white transition"
         >
           GitHub Repo
-        </a>
+        </a> */}
 
         <a
           href="/projects"

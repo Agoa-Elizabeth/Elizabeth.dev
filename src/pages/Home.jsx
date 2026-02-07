@@ -38,6 +38,15 @@ const Home = () => {
               >
                 Download CV
               </a>
+        
+             <a
+                href="https://github.com/Agoa-Elizabeth/portfolio-site"
+                target="_blank"
+                className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
+              >
+                GitHub 
+              </a>
+
             </div>
           </div>
           <div className="md:w-1/3 text-center">

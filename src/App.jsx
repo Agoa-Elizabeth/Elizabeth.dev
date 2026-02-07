@@ -8,6 +8,7 @@ import Contact from './pages/Contact'
 import Portfolio from "./pages/Portfolio.jsx";
 import KglInventory from "./pages/KglInventory.jsx";
 import Ecommerce from "./pages/Ecommerce.jsx";
+import Fundezer from "./pages/Fundezer.jsx";  
 
 function App() {
   const [darkMode, setDarkMode] = useState(false)
@@ -46,6 +47,7 @@ function App() {
             <Route path="/projects/portfolio" element={<Portfolio />} />
             <Route path="/projects/kgl-inventory" element={<KglInventory />} />
             <Route path="/projects/ecommerce-site" element={<Ecommerce />} />
+             <Route path="/projects/fundezer" element={<Fundezer />} />
           </Routes>
         </main>
         <Footer />
