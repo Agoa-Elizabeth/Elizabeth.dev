@@ -4,25 +4,25 @@ const Projects = () => {
       title: "Fundezer healthcare crowdfunding platform",
       description: "Fundezer is a health crowdfunding platform that helps patients raise money for medical treatments by connecting them with donors, hospitals, and campaigners in one secure system.",
       link: "/projects/fundezer",
-      image: "/publicimages/Screenshot 2026-01-29 145950.png"
+      image: "/Screenshot 2026-01-29 145950.png"
     },
     {
       title: "KGL Inventory system",
       description: "An inventory system mostly for tracking sales and stock built with Django and Bootstrap.",
       link: "/projects/kgl-inventory",
-      image: "/publicimages/Screenshot 2025-08-07 085526.png"
+      image: "/Screenshot 2025-08-07 085526.png"
     },
     {
       title: "E-Commerce Site",
       description: "Technical assessment about create responsive and validated forms.",
       link: "/projects/ecommerce-site",
-      image: "/publicimages/Screenshot 2025-05-09 135136.png"
+      image: "/Screenshot 2025-05-09 135136.png"
     },
     {
       title: "Portfolio Website",
       description: "This website — built with React, Tailwind CSS & love!",
       link: "/projects/portfolio",
-      image: "/publicimages/Screenshot 2025-09-21 085858.png"
+      image: "/Screenshot 2025-09-21 085858.png"
     }
   ]
 
@@ -49,7 +49,7 @@ const Projects = () => {
                   View Details
                 </a>
 
-                 {/* <a
+                {/* <a
                   href="https://kgl-project.onrender.com"
                   className="inline-block border border-primary text-primary px-4 py-2 rounded hover:bg-primary hover:text-white transition-colors duration-300 self-start"
                 >

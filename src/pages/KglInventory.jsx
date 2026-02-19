@@ -11,12 +11,12 @@ export default function KglInventory() {
           <h2 className="text-2xl font-semibold mb-4">KGL Inventory System</h2>
 
           <img
-            src= "/publicimages/Screenshot 2025-08-07 085526.png"
+            src="/Screenshot 2025-08-07 085526.png"
             alt="KGL Inventory System"
             className="rounded-xl shadow mb-6"
           />
 
-            <a
+          <a
             href="https://kgl-project.onrender.com"
             className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
           >
@@ -126,7 +126,7 @@ export default function KglInventory() {
           GitHub Repo
         </a> */}
 
-          <a
+        <a
           href="https://kgl-project.onrender.com"
           className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
         >

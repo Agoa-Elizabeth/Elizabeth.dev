@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 const Home = () => {
   return (
     <div>
@@ -38,14 +40,21 @@ const Home = () => {
               >
                 Download CV
               </a>
-        
-             <a
+
+              <a
                 href="https://github.com/Agoa-Elizabeth/portfolio-site"
                 target="_blank"
-                className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
+                className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50 ml-3"
               >
-                GitHub 
+                GitHub
               </a>
+
+              <Link
+                to="/contact"
+                className="inline-block border border-green-500 text-green-500 px-6 py-2 rounded hover:bg-green-500 hover:text-white transition-colors duration-300 ml-3"
+              >
+                Hire Me
+              </Link>
 
             </div>
           </div>
@@ -133,8 +142,8 @@ const Home = () => {
         <br />
         <h4 className="text-xl mb-4">Want to collaborate or hire me?</h4>
         <p className="mb-6">I'm open to freelance projects, internships. Let's connect!</p>
-        <a 
-          href="/contact" 
+        <a
+          href="/contact"
           className="inline-block border border-primary text-primary px-6 py-2 rounded hover:bg-primary hover:text-white transition-colors duration-300"
         >
           Contact Me

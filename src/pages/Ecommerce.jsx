@@ -9,7 +9,7 @@ export default function Ecommerce() {
         {/* Left Side - Image + Features */}
         <div>
           <img
-            src= "/publicimages/Screenshot 2025-05-09 135136.png"
+            src="/Screenshot 2025-05-09 135136.png"
             alt="E-commerce Screenshot"
             className="rounded-xl shadow w-full mb-6"
           />

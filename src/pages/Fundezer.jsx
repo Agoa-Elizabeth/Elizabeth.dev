@@ -13,7 +13,7 @@ export default function Fundezer() {
           </h2>
 
           <img
-            src= "/publicimages/Screenshot 2026-01-29 145950.png"
+            src="/Screenshot 2026-01-29 145950.png"
             alt="Fundezer platform preview"
             className="rounded-xl shadow mb-6"
           />

@@ -9,7 +9,7 @@ export default function Portfolio() {
         {/* Left Section - Image + Lists */}
         <div>
           <img
-            src= "/publicimages/Screenshot 2025-09-21 085858.png"
+            src="/Screenshot 2025-09-21 085858.png"
             alt="Portfolio Screenshot"
             className="rounded-lg shadow-lg w-full"
           />
