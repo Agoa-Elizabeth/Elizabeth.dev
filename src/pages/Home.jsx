@@ -51,7 +51,7 @@ const Home = () => {
 
               <Link
                 to="/contact"
-                className="inline-block border border-green-500 text-green-500 px-6 py-2 rounded hover:bg-green-500 hover:text-white transition-colors duration-300 ml-3"
+                className="inline-block border border-blue-500 text-blue-500 px-6 py-2 rounded hover:bg-blue-500 hover:text-white transition-colors duration-300 ml-3"
               >
                 Hire Me
               </Link>

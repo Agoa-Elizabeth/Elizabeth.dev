@@ -11,14 +11,14 @@ export default function KglInventory() {
           <h2 className="text-2xl font-semibold mb-4">KGL Inventory System</h2>
 
           <img
-            src="/Screenshot 2025-08-07 085526.png"
+            src="/Screenshot 2026-02-19 154926.png"
             alt="KGL Inventory System"
             className="rounded-xl shadow mb-6"
           />
 
           <a
             href="https://kgl-project.onrender.com"
-            className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
+            className="inline-block px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50 mt-4"
           >
             Visit Live Site
           </a>
@@ -128,7 +128,7 @@ export default function KglInventory() {
 
         <a
           href="https://kgl-project.onrender.com"
-          className="px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
+          className="inline-block px-5 py-2 rounded border border-blue-500 text-blue-500 hover:bg-blue-50"
         >
           Visit Live Site
         </a>

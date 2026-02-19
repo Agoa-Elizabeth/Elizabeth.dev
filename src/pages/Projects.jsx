@@ -10,7 +10,7 @@ const Projects = () => {
       title: "KGL Inventory system",
       description: "An inventory system mostly for tracking sales and stock built with Django and Bootstrap.",
       link: "/projects/kgl-inventory",
-      image: "/Screenshot 2025-08-07 085526.png"
+      image: "/Screenshot 2026-02-19 154926.png"
     },
     {
       title: "E-Commerce Site",
